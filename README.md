@@ -1,62 +1,50 @@
 JsonFileQueries:
-{
-  "general_info": {
-    "Welcome_message":"Welcome! Are you interested in investing or applying for a loan?",
-    "app's purpose": "Our platform connects investors and borrowers for Islamic-compliant financing.",
-    "working of the app": "Borrowers apply for financing, and investors fund them. Returns are shared based on Murabaha principles.",
-    "platform_security":"Our platform uses secure encryption and follows data protection laws to keep your information safe.",
-    "customer_support":"You can contact our support team via email at support@example.com or call 123-456-7890.",
-    "Information_required":"The following informations are required to apply for loan:Person's name,email,contact number,ID Proof number(any thing like aadhaar,PAN,DL...etc),Passport photo,bank account no.",
-    "languages_supported": "Our platform supports English, Hindi,Tamil and Arabic. More languages will be added soon.",
-    "mobile_devices_supported": "You can use our services via our mobile app, available on iOS and Android.",
-    "fees_and_charges": "We do not charge registration fees. Small transaction fees may apply during investments or withdrawals.",
-    "registration": "Click 'Sign Up' on our website, fill in the form, and verify your email.",
-    "mode_of_contact": "You can reach us via live chat on our website, email support@example.com, or call our hotline."
+[
+  "Welcome! Our platform connects investors and borrowers for Islamic-compliant financing based on Murabaha principles.",
+  "You can start with as little as ₹5,000. Would you like to know about the process?",
+  "Borrowers can apply for financing by providing personal details such as name, email, contact number, ID proof (Aadhaar, PAN, DL, etc.), passport photo, and bank account number, while investors can start investing with as little as ₹5,000.",
+  "The process is simple: register by clicking 'Sign Up' on our website, fill in the form, verify your email, and then access opportunities via the 'Invest' section or submit a loan application with the required documents.",
+  "Our platform supports English, Hindi, Tamil, and Arabic (with more languages coming soon), and services are available via our iOS and Android mobile apps.",
+  "We charge no registration fees, though small transaction fees may apply during investments or withdrawals.",
+  "If you need to invest Go to the 'Invest' section and choose an opportunity.",
+  "Investors can track investments and returns in their dashboard under 'My Investments' or 'My Portfolio'", 
+  "Withdrawals are processed within 5 business days, and early withdrawals are allowed in certain cases but may reduce returns.",
+  "All investments carry some risk. Please review our risk disclosures before investing.",
+  "The minimum investment amount is ₹5,000.",
+  "Investment durations vary depending on the opportunity. Typical terms range from 6 to 24 months.",
+  "Investment returns may be subject to local tax laws. Please consult your tax advisor.",
+  "We perform due diligence on all borrowers to minimize investor risk.",
+  "You can track returns in your dashboard under 'My Investments'.",
+  "You can request an extension for payment by contacting support before your due date.",
+  "We send SMS and email reminders 3 days before your repayment is due.",
+  "Borrowers must be residents with steady income, ID and income proof, and bank statements, and all applications are processed within 3-5 business days.",
+  "Repayments are interest-free, due monthly, and can be made via bank transfer, UPI, or partner gateways, with SMS and email reminders sent before due dates. Late payments may incur penalties, but borrowers can request extensions by contacting support.",
+  "Both borrowers and investors can download PDF statements, track applications or repayments through the dashboard, and update profile settings as needed.",
+  "Our platform ensures security with encryption, complies with data protection laws, and is certified by recognized Shariah scholars.",
+  "For assistance, you can reach us via live chat, email (support@example.com), or call our hotline at 123-456-7890.",
+  "Murabaha is a Shariah-compliant contract where profit is pre-agreed.",
+  "Missing repayments may lead to penalties or suspension of account.",
+  "To reset your password, click on 'Forgot Password' on the login page and follow the instructions.",
+  "To close your account, please contact customer support with your request.",
+  "You can read our privacy policy on the website under 'Legal' section.",
+  "You can update your profile by logging into your account and selecting 'Profile Settings'.",
+  "Please contact support with your new bank account details for verification.",
+  "Late payments may incur penalties as per your agreement. Please check your dashboard for details.",
+  "You can track your loan application status in your account dashboard.",
+  "You can change your registered mobile number or email from the 'Profile Settings' page.",
+  "To update your residential address, submit valid proof of address in your account dashboard.Residential address should be as it is as in your Aadhaar Card.",
+  "You can enable two-factor authentication for additional security.",
+  "Your account will be locked after multiple failed login attempts; contact support to unlock it.",
+  "You can link multiple bank accounts to your profile for easier repayments and withdrawals.",
+  "Transactions are secured with end-to-end encryption.",
+  "Instant notifications are sent for all deposits, withdrawals, and repayments.",
+  "You can download your transaction history for any period as a PDF or CSV file.",
+  "Our support team is available 24/7 via live chat and email.",
+  "You can schedule a call with a loan officer to discuss complex financing queries.",
+  "All complaints are logged and tracked in your account dashboard for transparency."
+]
 
-  },
-  "investor": {
-    "Investing":"Great! You can start with as little as ₹5,000. Would you like to know about the process?",
-    "how_to_invest": "Go to the 'Invest' section and choose an opportunity.",
-    "minimum_amount": "The minimum investment amount is ₹5,000.",
-    "investment_return": "You can track returns in your dashboard under 'My Investments'.",
-    "investment_risks":"All investments carry some risk. Please review our risk disclosures before investing.",
-    "withdrawal_process":"You can request withdrawal of your investment returns via the dashboard. Withdrawals are processed within 5 business days.",
-    "investment_duration":"Investment durations vary depending on the opportunity. Typical terms range from 6 to 24 months.",
-    "early_withdrawal": "Early withdrawal is allowed in certain cases but may reduce your returns.",
-    "tax_information": "Investment returns may be subject to local tax laws. Please consult your tax advisor.",
-    "risk_management": "We perform due diligence on all borrowers to minimize investor risk.",
-    "tracking_investment": "You can track your investments through the 'My Portfolio' section in your dashboard."
 
-  },
-  "borrower": {
-    "how_to_apply_for_loan": "Register and submit the loan application with required documents.",
-    "required_documents_for_financing": "You need ID proof, income proof, and bank statements.",
-    "loan_eligibility":"To be eligible, you must be a resident, have a steady income, and pass our credit checks.",
-    "loan_interest_rate":"Our loans comply with Islamic financing principles, so there is no interest charged.",
-    "loan_status_tracking":"You can track your loan application status in your account dashboard.",
-    "loan_processing_time": "Loan applications are processed within 3-5 business days.",
-    "loan_repayment_methods": "You can repay using bank transfer, UPI, or our partner payment gateways.",
-    "loan_extension": "You can request an extension by contacting support before your due date."
-  },
-  "tracking": {
-    "repayment_due": "Repayments are due monthly. Check your dashboard for exact dates.",
-    "late_payment":"Late payments may incur penalties as per your agreement. Please check your dashboard for details.",
-    "account_statement":"You can track your loan application status in your account dashboard.",
-    "how_to_download_statement": "Go to your account dashboard, select 'Statements', and click 'Download PDF'.",
-    "due_date_reminder": "We send SMS and email reminders 3 days before your repayment is due."
-  },
-  "FAQ": {
-    "what_is_murabaha": "Murabaha is a Shariah-compliant contract where profit is pre-agreed.",
-    "missing_repayments": "Missing repayments may lead to penalties or suspension of account.",
-    "how_to_reset_password":"To reset your password, click on 'Forgot Password' on the login page and follow the instructions.",
-    "account_closure":"To close your account, please contact customer support with your request.",
-    "privacy_policy":"You can read our privacy policy on the website under 'Legal' section.",
-    "how_to_update_profile": "You can update your profile by logging into your account and selecting 'Profile Settings'.",
-    "is_platform_shariah_certified": "Yes, our platform is certified by recognized Shariah scholars.",
-    "how_to_change_bank_account": "Please contact support with your new bank account details for verification."
-
-  }
-}
 
 Code:
 from fastapi import FastAPI
@@ -67,7 +55,7 @@ from sentence_transformers import SentenceTransformer,util
 
 app=FastAPI()
 
-with open("knowledge_base.json") as f:
+with open("knowledge_base1.json") as f:
     kb=json.load(f)
 
 user_context={}
@@ -78,12 +66,11 @@ class ChatRequest(BaseModel):
 
 model = SentenceTransformer("all-MiniLM-L6-v2")
 
-knowledge_pairs=[]
-for intent,qa in kb.items():
-    for q,a in qa.items():
-        text=f"{q}::{a}"
-        emb=model.encode(text,convert_to_tensor=True)
-        knowledge_pairs.append((emb,a))
+knowledge_pairs = []
+for text in kb:   
+    emb = model.encode(text, convert_to_tensor=True)
+    knowledge_pairs.append((emb, text))
+
 
 def get_semantic_response(message:str):
     query_emb=model.encode(message,convert_to_tensor=True)
@@ -113,310 +100,365 @@ async def chat_endpoint(Chat_req:ChatRequest):
     user_context[session]=context[-5:]
 
     return {"response":response}
-
-    Sample outputs:
     
-1)How the platform security is handled?
+Sample outputs:
+    
+1)Give me the eligibility criteria for loan application.
 {
-  "response": "Our platform uses secure encryption and follows data protection laws to keep your information safe."
+  "response": "Borrowers can apply for financing by providing personal details such as name, email, contact number, ID proof (Aadhaar, PAN, DL, etc.), passport photo, and bank account number, while investors can start investing with as little as â‚¹5,000."
 }
 
-2)How the customer support is provided?
-{
-  "response": "You can contact our support team via email at support@example.com or call 123-456-7890."
-}
-
-3)what are the necessary documents required?
-{
-  "response": "You need ID proof, income proof, and bank statements."
-}
-
-4)what are the informations required to fill the application?
-{
-  "response": "The following informations are required to apply for loan:Person's name,email,contact number,ID Proof number(any thing like aadhaar,PAN,DL...etc),Passport photo,bank account no."
-}
-
-5)which kind of languages are supported by this app?
-{
-  "response": "Our platform supports English, Hindi,Tamil and Arabic. More languages will be added soon."
-}
-
-6)which devices are supported by this app?
-{
-  "response": "You can use our services via our mobile app, available on iOS and Android."
-}
-
-7)how much fees does it cost?
-{
-  "response": "We do not charge registration fees. Small transaction fees may apply during investments or withdrawals."
-}
-
-8)how to register?
-{
-  "response": "Click 'Sign Up' on our website, fill in the form, and verify your email."
-}
-
-9)how to contact you?
-{
-  "response": "You can reach us via live chat on our website, email support@example.com, or call our hotline."
-}
-
-10)how do we contact you?
-{
-  "response": "You can reach us via live chat on our website, email support@example.com, or call our hotline."
-}
-
-11)how the investment process is done?
-{
-  "response": "Go to the 'Invest' section and choose an opportunity."
-}
-
-12)how much amount i can invest?
+2)How much amount I can initially invest?
 {
   "response": "The minimum investment amount is â‚¹5,000."
 }
 
-13)how to track investments?
+3)How much amount I can initially invest?I would like to know the process.
 {
-  "response": "You can track your investments through the 'My Portfolio' section in your dashboard."
+  "response": "The minimum investment amount is â‚¹5,000."
 }
 
-14)how to track investment returns?
+4)What are the details required to apply for loan?
+{
+  "response": "Borrowers can apply for financing by providing personal details such as name, email, contact number, ID proof (Aadhaar, PAN, DL, etc.), passport photo, and bank account number, while investors can start investing with as little as â‚¹5,000."
+}
+
+5)I want to change my bank account and update my new bank account details.how can it be did?
+{
+  "response": "Please contact support with your new bank account details for verification."
+}
+
+6)How to invest amount?
+{
+  "response": "If you need to invest Go to the 'Invest' section and choose an opportunity."
+}
+
+7)I need to contact you for support.Is it possible?
+{
+  "response": "For assistance, you can reach us via live chat, email (support@example.com), or call our hotline at 123-456-7890."
+}
+
+8)How to track investments?
 {
   "response": "You can track returns in your dashboard under 'My Investments'."
 }
 
-15)how to manage risks in investments?
+9)How to download my account statements?
 {
-  "response": "All investments carry some risk. Please review our risk disclosures before investing."
+  "response": "You can download your transaction history for any period as a PDF or CSV file."
 }
 
-16)explain about the management of risks in investment.
+10)Which languages are supported by the app?
 {
-  "response": "All investments carry some risk. Please review our risk disclosures before investing."
+  "response": "Our platform supports English, Hindi, Tamil, and Arabic (with more languages coming soon), and services are available via our iOS and Android mobile apps."
 }
 
-17)how long is the investment duration?
+11)What are the repayment methods used in this app?
 {
-  "response": "Investment durations vary depending on the opportunity. Typical terms range from 6 to 24 months."
+  "response": "Repayments are interest-free, due monthly, and can be made via bank transfer, UPI, or partner gateways, with SMS and email reminders sent before due dates. Late payments may incur penalties, but borrowers can request extensions by contacting support."
 }
 
-18)give me the time period for an investment.
+12)I can't able to pay amount on the actual date given.I need 2 days to extend my payment?
 {
-  "response": "Investment durations vary depending on the opportunity. Typical terms range from 6 to 24 months."
+  "response": "You can request an extension for payment by contacting support before your due date."
 }
 
-19)is withdrawal allowed?
-{
-  "response": "Early withdrawal is allowed in certain cases but may reduce your returns."
-}
-
-20)how the withdrawal is did?
-{
-  "response": "You can request withdrawal of your investment returns via the dashboard. Withdrawals are processed within 5 business days."
-}
-
-21)give me the information about the tax.
-{
-  "response": "Investment returns may be subject to local tax laws. Please consult your tax advisor."
-}
-
-22)how the loan is applied?
-{
-  "response": "Register and submit the loan application with required documents."
-}
-
-23)give me the procedure for loan application.
-{
-  "response": "Register and submit the loan application with required documents."
-}
-
-24)give me the eligibility criteria for loan.
-{
-  "response": "To be eligible, you must be a resident, have a steady income, and pass our credit checks."
-}
-
-25)who can apply for loan?
-{
-  "response": "To be eligible, you must be a resident, have a steady income, and pass our credit checks."
-}
-
-26)give me the rate of interest for loan.
-{
-  "response": "Our loans comply with Islamic financing principles, so there is no interest charged."
-}
-
-27)what are the methods in repaying of a loan?
-{
-  "response": "You can repay using bank transfer, UPI, or our partner payment gateways."
-}
-
-28)In how many days the loan applications are processed?
-{
-  "response": "Loan applications are processed within 3-5 business days."
-}
-
-29)Can I request to exceed the due date for loan amount?
-{
-  "response": "You can request an extension by contacting support before your due date."
-}
-
-30)Is permission given to exceed the due date for loan amount?
-{
-  "response": "You can request an extension by contacting support before your due date."
-}
-
-31)How to track my repayments that are due?
-{
-  "response": "Repayments are due monthly. Check your dashboard for exact dates."
-}
-
-32)How to track my loan application status?
-{
-  "response": "You can track your loan application status in your account dashboard."
-}
-
-33)What happens if the payments are done late?
-{
-  "response": "Late payments may incur penalties as per your agreement. Please check your dashboard for details."
-}
-
-34)How the reminder for loan repayment is given before the due date?
-{
-  "response": "We send SMS and email reminders 3 days before your repayment is due."
-}
-
-35)how to download my account statement?
-{
-  "response": "Go to your account dashboard, select 'Statements', and click 'Download PDF'."
-}
-
-36)explain about murabaha.
+13)How the murabaha principle is applied?
 {
   "response": "Murabaha is a Shariah-compliant contract where profit is pre-agreed."
 }
 
-37)what happens if the payments are missed?
-{
-  "response": "Missing repayments may lead to penalties or suspension of account."
-}
-
-38)is platform shariah a verified platform?
-{
-  "response": "Yes, our platform is certified by recognized Shariah scholars."
-}
-
-39)how can i reset password?
-{
-  "response": "To reset your password, click on 'Forgot Password' on the login page and follow the instructions."
-}
-
-40)how can i change my profile in this app?
-{
-  "response": "You can update your profile by logging into your account and selecting 'Profile Settings'."
-}
-
-41)how can i change my bank account in this app?
-{
-  "response": "Please contact support with your new bank account details for verification."
-}
-
-42)how can i close my account?
-{
-  "response": "To close your account, please contact customer support with your request."
-}
-
-43)how to check your privacy policies?
-{
-  "response": "You can read our privacy policy on the website under 'Legal' section."
-}
-
-44)how the password is reset?
-{
-  "response": "To reset your password, click on 'Forgot Password' on the login page and follow the instructions."
-}
-
-45)without the informations required can i able to register in this app?
-{
-  "response": "Click 'Sign Up' on our website, fill in the form, and verify your email."
-}
-
-46)I need to update my bank details.what are the various ways to update it?
-{
-  "response": "Please contact support with your new bank account details for verification."
-}
-
-47)I forgot my password and struggling and I can't able to login,what can I do?
-{
-  "response": "To reset your password, click on 'Forgot Password' on the login page and follow the instructions."
-}
-
-48)I Applied for loan yesterday, when will I know the status?
-{
-  "response": "Loan applications are processed within 3-5 business days."
-}
-
-49)I don't know hindi,is there any other languages supported apart from hindi?
-{
-  "response": "Our platform supports English, Hindi,Tamil and Arabic. More languages will be added soon."
-}
-
-50)what paperwork is required?
-{
-  "response": "You need ID proof, income proof, and bank statements."
-}
-
-51)I have some problems in family so I can't able to pay the loan amount on time.I need to extend the date of paying loan?
-{
-  "response": "You can request an extension by contacting support before your due date."
-}
-
-52)How the profile is updated?
-{
-  "response": "You can update your profile by logging into your account and selecting 'Profile Settings'."
-}
-
-53)How do I check how I am saving my money?
-{
-  "response": "You can track returns in your dashboard under 'My Investments'."
-}
-
-54)What happens if I pay late?
+14)What happens if the payments are late?
 {
   "response": "Late payments may incur penalties as per your agreement. Please check your dashboard for details."
 }
 
-55)Need a loan, what's the process?
-{
-  "response": "To be eligible, you must be a resident, have a steady income, and pass our credit checks."
-}
-
-56)What's the smallest amount I can put in?
-{
-  "response": "The minimum investment amount is â‚¹5,000."
-}
-
-57)As an investor, how are borrowers verified?
-{
-  "response": "Borrowers apply for financing, and investors fund them. Returns are shared based on Murabaha principles."
-}
-
-58)As a borrower, how are my repayments tracked?
+15)How to track my status of loan?
 {
   "response": "You can track your loan application status in your account dashboard."
 }
 
-59)Forgot my password, what should I do?
+16)In which mode of contact reminder is sent for loan repayment?
+{
+  "response": "We send SMS and email reminders 3 days before your repayment is due."
+}
+
+17)In which mode of contact remainder is sent for loan repayment?
+{
+  "response": "Repayments are interest-free, due monthly, and can be made via bank transfer, UPI, or partner gateways, with SMS and email reminders sent before due dates. Late payments may incur penalties, but borrowers can request extensions by contacting support."
+}
+
+18)what happens if the payments are missed?
+{
+  "response": "Missing repayments may lead to penalties or suspension of account."
+}
+
+19)I am interested in investing amounts.Initially how much amount I can invest?
+{
+  "response": "If you need to invest Go to the 'Invest' section and choose an opportunity."
+}
+
+20)In which dashboard I can add profile?
+{
+  "response": "You can update your profile by logging into your account and selecting 'Profile Settings'."
+}
+
+21)How many business days does loan processing take?
+{
+  "response": "Borrowers must be residents with steady income, ID and income proof, and bank statements, and all applications are processed within 3-5 business days."
+}
+
+22)What do I do if I forget my password?
 {
   "response": "To reset your password, click on 'Forgot Password' on the login page and follow the instructions."
 }
 
-60)How can I reach customer service?
+23)What is Murabaha?
 {
-  "response": "You can contact our support team via email at support@example.com or call 123-456-7890."
+  "response": "Murabaha is a Shariah-compliant contract where profit is pre-agreed."
 }
 
+24)What kind of risks are involved in investing?
+{
+  "response": "All investments carry some risk. Please review our risk disclosures before investing."
+}
 
+25)In which dashboard can I change my phone number?
+{
+  "response": "You can change your registered mobile number or email from the 'Profile Settings' page."
+}
 
+26)If I need to secure my password how the security can be provided?
+{
+  "response": "You can enable two-factor authentication for additional security."
+}
 
+27)Can I change my house address?
+{
+  "response": "To update your residential address, submit valid proof of address in your account dashboard.Residential address should be as it is as in your Aadhaar Card."
+}
 
+28)I forgot the login details and I am entering the unknown details to login.
+{
+  "response": "To reset your password, click on 'Forgot Password' on the login page and follow the instructions."
+}
+
+29)I have more than 2 bank accounts in different banks.but I need to import it in the app?
+{
+  "response": "You can link multiple bank accounts to your profile for easier repayments and withdrawals."
+}
+
+30)I have more than 2 bank accounts in different banks.but I need to add it in the app.
+{
+  "response": "You can link multiple bank accounts to your profile for easier repayments and withdrawals."
+}
+
+31)If I need help then how to contact the team.how much time period our support team is available?
+{
+  "response": "Our support team is available 24/7 via live chat and email."
+}
+
+32)I have more than 2 bank accounts in different banks.but I need to connect it in the app.
+{
+  "response": "You can link multiple bank accounts to your profile for easier repayments and withdrawals."
+}
+
+33)I don't know the login details and I gave the unknown details.What happens now?
+{
+  "response": "Your account will be locked after multiple failed login attempts; contact support to unlock it."
+}
+
+34)I deposited money from my bank account,withdrawed and repayed amounts through bank accounts.But is there any messages sent to the person after doing these process?
+{
+  "response": "Instant notifications are sent for all deposits, withdrawals, and repayments."
+}
+
+35)I complained about my bank accounts that are being used by other people without my knowledge.Is the complained datas safe?
+{
+  "response": "All complaints are logged and tracked in your account dashboard for transparency."
+}
+
+36)Is it possible to know about the investments that happened previously?
+{
+  "response": "You can track returns in your dashboard under 'My Investments'."
+}
+
+37)I want to know how small an investment can be made on the platform.
+{
+  "response": "The minimum investment amount is â‚¹5,000."
+}
+
+38)What do users usually invest first?
+{
+  "response": "If you need to invest Go to the 'Invest' section and choose an opportunity."
+}
+
+39)Can you explain what steps a borrower goes through to get financing?
+{
+  "response": "You can schedule a call with a loan officer to discuss complex financing queries."
+}
+
+40)What should someone have in their records to apply for loan?
+{
+  "response": "Borrowers can apply for financing by providing personal details such as name, email, contact number, ID proof (Aadhaar, PAN, DL, etc.), passport photo, and bank account number, while investors can start investing with as little as â‚¹5,000."
+}
+
+41)Is there any criteria for loan application.
+{
+  "response": "Borrowers must be residents with steady income, ID and income proof, and bank statements, and all applications are processed within 3-5 business days."
+}
+
+42)What should a borrower expect if they miss a repayment?
+{
+  "response": "Missing repayments may lead to penalties or suspension of account."
+}
+
+43)Are there any penalties or notifications for overdue payments?
+{
+  "response": "Late payments may incur penalties as per your agreement. Please check your dashboard for details."
+}
+
+44)I’d like to know the different languages in which users can interact in.
+{
+  "response": "Our platform supports English, Hindi, Tamil, and Arabic (with more languages coming soon), and services are available via our iOS and Android mobile apps."
+}
+
+45)Are there plans to add more languages to the platform?
+{
+  "response": "Our platform supports English, Hindi, Tamil, and Arabic (with more languages coming soon), and services are available via our iOS and Android mobile apps."
+}
+
+46)What’s the procedure for linking a new bank account?
+{
+  "response": "Please contact support with your new bank account details for verification."
+}
+
+47)What's the smallest amount of capital one can commit?,Is there a floor for starting an investment?
+{
+  "response": "The minimum investment amount is â‚¹5,000."
+}
+
+48)How can I monitor the performance and earnings of my portfolio?
+{
+  "response": "You can track returns in your dashboard under 'My Investments'."
+}
+
+49)How long does it typically take to get my money out?
+{
+  "response": "Withdrawals are processed within 5 business days, and early withdrawals are allowed in certain cases but may reduce returns."
+}
+
+50)What is the specific time period for finance opportunities?
+{
+  "response": "Investment durations vary depending on the opportunity. Typical terms range from 6 to 24 months."
+}
+
+51)How much fees is associated with adding funds or removing funds?
+{
+  "response": "We charge no registration fees, though small transaction fees may apply during investments or withdrawals."
+}
+
+52)Will my earnings on this platform affect my local tax obligations?
+{
+  "response": "Investment returns may be subject to local tax laws. Please consult your tax advisor."
+}
+
+53)Is there a charge for signing up?
+{
+  "response": "We charge no registration fees, though small transaction fees may apply during investments or withdrawals."
+}
+
+54)Are the monthly payments fixed without compounding charges?
+{
+  "response": "Repayments are interest-free, due monthly, and can be made via bank transfer, UPI, or partner gateways, with SMS and email reminders sent before due dates. Late payments may incur penalties, but borrowers can request extensions by contacting support."
+}
+
+55)How is the profit calculated in murabaha structure?
+{
+  "response": "Murabaha is a Shariah-compliant contract where profit is pre-agreed."
+}
+
+56)What's the typical time required for loan review process?
+{
+  "response": "Borrowers must be residents with steady income, ID and income proof, and bank statements, and all applications are processed within 3-5 business days."
+}
+
+57)How do new users get access to the investment/borrowing features?
+{
+  "response": "The process is simple: register by clicking 'Sign Up' on our website, fill in the form, verify your email, and then access opportunities via the 'Invest' section or submit a loan application with the required documents."
+}
+
+58)Where do I find a summary of my capital growth?
+{
+  "response": "You can track returns in your dashboard under 'My Investments'."
+}
+
+59)How fast I will hear back about my application's approval?
+{
+  "response": "You can track your loan application status in your account dashboard."
+}
+
+60)what are the first steps to join the platform for new users.
+{
+  "response": "The process is simple: register by clicking 'Sign Up' on our website, fill in the form, verify your email, and then access opportunities via the 'Invest' section or submit a loan application with the required documents."
+}
+
+61)can I request an adjustment to my repayment schedule?
+{
+  "response": "We send SMS and email reminders 3 days before your repayment is due."
+}
+
+62)What channels are available for users to make my monthly payments?
+{
+  "response": "Repayments are interest-free, due monthly, and can be made via bank transfer, UPI, or partner gateways, with SMS and email reminders sent before due dates. Late payments may incur penalties, but borrowers can request extensions by contacting support."
+}
+
+63)What does the platform ensure I don't forget a payment date?
+{
+  "response": "Late payments may incur penalties as per your agreement. Please check your dashboard for details."
+}
+
+64)can I access this app in smartphone?
+{
+  "response": "Our platform supports English, Hindi, Tamil, and Arabic (with more languages coming soon), and services are available via our iOS and Android mobile apps."
+}
+
+65)Which is the best way to get in touch with the team?
+{
+  "response": "Our support team is available 24/7 via live chat and email."
+}
+
+66)How is the confidentiality of my personal and transaction data protected?
+{
+  "response": "Transactions are secured with end-to-end encryption."
+}
+
+67)What security protocols are implemented to prevent unauthorized access to my account?
+{
+  "response": "You can enable two-factor authentication for additional security."
+}
+
+68)What's the procedure for providing a new proof of residency?
+{
+  "response": "To update your residential address, submit valid proof of address in your account dashboard.Residential address should be as it is as in your Aadhaar Card."
+}
+
+69)What is the procedure for permanently deactivating my account?
+{
+  "response": "To close your account, please contact customer support with your request."
+}
+
+70)What's the core religious contract used for financing and who certifies it?
+{
+  "response": "Welcome! Our platform connects investors and borrowers for Islamic-compliant financing based on Murabaha principles."
+}
+
+71)I need to get to know whether the app is safe or not for managing databases of my transaction history.
+{
+  "response": "You can download your transaction history for any period as a PDF or CSV file."
+}
+
+72)What are the necessary records should a borrower have inorder to fill the loan application form?
+{
+  "response": "Borrowers must be residents with steady income, ID and income proof, and bank statements, and all applications are processed within 3-5 business days."
+}
